@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>American Heritage Bank - Online Banking</title>
+  <link rel="stylesheet" href="css/banking-styles.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="fontawesome-free-6.7.2-web/css/all.min.css">
+</head>
+<body>
+  <!-- App Container -->
+  <div class="app-container">
+    <!-- Login Screen -->
+    <section id="login-screen" class="screen active">
+      <div class="login-container">
+        <div class="logo">
+          <i class="fas fa-university"></i>
+          <h1>American Heritage Bank</h1>
+        </div>
+        <div class="login-form">
+          <h2>Welcome Back</h2>
+          <p>Secure access to your inheritance account</p>
+          <form id="login-form">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="Enter your email address" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="Enter your phone number" required>
+            </div>
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input type="password" id="password" placeholder="Enter your password" required>
+            </div>
+            <div class="form-options">
+              <div class="remember-me">
+                <input type="checkbox" id="remember">
+                <label for="remember">Remember me</label>
+              </div>
+              <a href="#" class="forgot-password">Forgot Password?</a>
+            </div>
+            <button type="submit" class="btn btn-primary">Secure Login</button>
+            <div class="login-help">
+              <p><small>For security, we use multi-factor authentication</small></p>
+            </div>
+            <div class="secure-indicator">
+              <i class="fas fa-shield-alt"></i>
+              <span>256-bit SSL Encryption</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dashboard Screen -->
+    <section id="dashboard-screen" class="screen">
+      <header class="app-header">
+        <div class="logo">
+          <i class="fas fa-university"></i>
+          <span>American Heritage Bank</span>
+        </div>
+        <div class="user-info">
+          <span class="user-name">Demo User</span>
+          <div class="user-avatar">
+            <i class="fas fa-user-circle"></i>
+          </div>
+        </div>
+      </header>
+      
+      <main class="dashboard-content">
+        <h2>Dashboard</h2>
+        
+        <div class="account-summary">
+          <h3>Your Accounts</h3>
+          <div class="accounts-container">
+            <!-- Account Cards -->
+            <div class="account-card inheritance-account">
+              <div class="account-info">
+                <h4>Inheritance Trust Account</h4>
+                <p class="account-number">****9999</p>
+                <p class="account-type">Estate Settlement Fund</p>
+              </div>
+              <div class="account-balance">
+                <p class="balance-amount">$50,000,000.00</p>
+                <p class="balance-label">Available Balance</p>
+                <p class="inheritance-note">Inheritance Assets</p>
+              </div>
+            </div>
+            
+            <div class="account-card">
+              <div class="account-info">
+                <h4>Checking Account</h4>
+                <p class="account-number">****4567</p>
+              </div>
+              <div class="account-balance">
+                <p class="balance-amount">$750,543.87</p>
+                <p class="balance-label">Available Balance</p>
+              </div>
+            </div>
+            
+            <div class="account-card">
+              <div class="account-info">
+                <h4>Savings Account</h4>
+                <p class="account-number">****7890</p>
+              </div>
+              <div class="account-balance">
+                <p class="balance-amount">$157,500.52</p>
+                <p class="balance-label">Available Balance</p>
+              </div>
+            </div>
+            
+            <div class="account-card credit-card">
+              <div class="account-info">
+                <h4>Credit Card</h4>
+                <p class="account-number">****1234</p>
+              </div>
+              <div class="account-balance">
+                <p class="balance-amount">$350.45</p>
+                <p class="balance-label">Current Balance</p>
+                <p class="credit-limit">Limit: $5,000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="quick-actions">
+          <h3>Quick Actions</h3>
+          <div class="actions-container">
+            <button class="action-btn" id="transfer-btn">
+              <i class="fas fa-exchange-alt"></i>
+              <span>Transfer</span>
+            </button>
+            <button class="action-btn">
+              <i class="fas fa-file-invoice-rand"></i>
+              <span>Pay Bills</span>
+            </button>
+            <button class="action-btn">
+              <i class="fas fa-mobile-alt"></i>
+              <span>Mobile Deposit</span>
+            </button>
+            <button class="action-btn" id="history-btn">
+              <i class="fas fa-history"></i>
+              <span>History</span>
+            </button>
+          </div>
+        </div>
+        
+        <div class="recent-transactions">
+          <div class="section-header">
+            <h3>Recent Transactions</h3>
+            <a href="#" id="view-all-transactions">View All</a>
+          </div>
+          <div class="transactions-list">
+            <div class="transaction-item">
+              <div class="transaction-icon">
+                <i class="fas fa-shopping-cart"></i>
+              </div>
+              <div class="transaction-details">
+                <p class="transaction-name">Grocery Store</p>
+                <p class="transaction-date">Jul 24, 2025</p>
+              </div>
+              <p class="transaction-amount expense">-$85.43</p>
+            </div>
+            
+            <div class="transaction-item">
+              <div class="transaction-icon">
+                <i class="fas fa-hamburger"></i>
+              </div>
+              <div class="transaction-details">
+                <p class="transaction-name">Restaurant</p>
+                <p class="transaction-date">Jul 23, 2025</p>
+              </div>
+              <p class="transaction-amount expense">-$32.50</p>
+            </div>
+            
+            <div class="transaction-item">
+              <div class="transaction-icon">
+                <i class="fas fa-building"></i>
+              </div>
+              <div class="transaction-details">
+                <p class="transaction-name">Salary Deposit</p>
+                <p class="transaction-date">Jul 20, 2025</p>
+              </div>
+              <p class="transaction-amount income">+$3,250.00</p>
+            </div>
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- Transfer Money Screen -->
+    <section id="transfer-screen" class="screen">
+      <header class="app-header">
+        <div class="back-button" id="transfer-back">
+          <i class="fas fa-arrow-left"></i>
+        </div>
+        <h2>Transfer Money</h2>
+      </header>
+      
+      <main class="transfer-content">
+        <form id="transfer-form">
+          <div class="form-group">
+            <label for="from-account">From Account</label>
+            <select id="from-account">
+              <option value="inheritance999">Inheritance Trust Account (****9999) - $50,000,000.00</option>
+              <option value="checking123">Checking Account (****4567) - $750,543.87</option>
+              <option value="savings456">Savings Account (****7890) - $157,500.52</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="to-account">To Account</label>
+            <select id="to-account">
+              <option value="checking123">Checking Account (****4567)</option>
+              <option value="savings456">Savings Account (****7890)</option>
+              <option value="credit789">Credit Card (****1234)</option>
+              <option value="inheritance999">Inheritance Trust Account (****9999)</option>
+              <option value="other">External Bank Account</option>
+              <option value="wire">International Wire Transfer</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="transfer-amount">Amount</label>
+            <div class="amount-input">
+              <span class="currency-symbol">$</span>
+              <input type="number" id="transfer-amount" placeholder="0.00" step="0.01">
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="transfer-description">Description (Optional)</label>
+            <input type="text" id="transfer-description" placeholder="Add a note">
+          </div>
+          
+          <div class="transfer-limits">
+            <p><small><i class="fas fa-info-circle"></i> Daily transfer limit: $100,000</small></p>
+            <p><small><i class="fas fa-shield-alt"></i> All transfers are secured with 256-bit encryption</small></p>
+          </div>
+          
+          <button type="submit" class="btn btn-primary">Process Secure Transfer</button>
+        </form>
+      </main>
+    </section>
+
+    <!-- Transaction History Screen -->
+    <section id="history-screen" class="screen">
+      <header class="app-header">
+        <div class="back-button" id="history-back">
+          <i class="fas fa-arrow-left"></i>
+        </div>
+        <h2>Transaction History</h2>
+      </header>
+      
+      <main class="history-content">
+        <div class="filter-options">
+          <div class="filter-group">
+            <label for="account-filter">Account</label>
+            <select id="account-filter">
+              <option value="all">All Accounts</option>
+              <option value="checking123">Checking Account</option>
+              <option value="savings456">Savings Account</option>
+              <option value="credit789">Credit Card</option>
+            </select>
+          </div>
+          
+          <div class="filter-group">
+            <label for="date-filter">Time Period</label>
+            <select id="date-filter">
+              <option value="30">Last 30 Days</option>
+              <option value="90">Last 90 Days</option>
+              <option value="year">This Year</option>
+              <option value="all">All Time</option>
+            </select>
+          </div>
+          
+          <div class="search-container">
+            <input type="text" id="transaction-search" placeholder="Search transactions...">
+            <i class="fas fa-search"></i>
+          </div>
+        </div>
+        
+        <div class="transactions-container">
+          <div class="transaction-item">
+            <div class="transaction-icon">
+              <i class="fas fa-shopping-cart"></i>
+            </div>
+            <div class="transaction-details">
+              <p class="transaction-name">Grocery Store</p>
+              <p class="transaction-date">Jul 24, 2025</p>
+              <p class="transaction-account">Checking Account</p>
+            </div>
+            <p class="transaction-amount expense">-$85.43</p>
+          </div>
+          
+          <div class="transaction-item">
+            <div class="transaction-icon">
+              <i class="fas fa-hamburger"></i>
+            </div>
+            <div class="transaction-details">
+              <p class="transaction-name">Restaurant</p>
+              <p class="transaction-date">Jul 23, 2025</p>
+              <p class="transaction-account">Credit Card</p>
+            </div>
+            <p class="transaction-amount expense">-$32.50</p>
+          </div>
+          
+          <div class="transaction-item">
+            <div class="transaction-icon">
+              <i class="fas fa-building"></i>
+            </div>
+            <div class="transaction-details">
+              <p class="transaction-name">Salary Deposit</p>
+              <p class="transaction-date">Jul 20, 2025</p>
+              <p class="transaction-account">Checking Account</p>
+            </div>
+            <p class="transaction-amount income">+$3,250.00</p>
+          </div>
+          
+          <div class="transaction-item">
+            <div class="transaction-icon">
+              <i class="fas fa-exchange-alt"></i>
+            </div>
+            <div class="transaction-details">
+              <p class="transaction-name">Transfer to Savings</p>
+              <p class="transaction-date">Jul 15, 2025</p>
+              <p class="transaction-account">Checking Account</p>
+            </div>
+            <p class="transaction-amount expense">-$500.00</p>
+          </div>
+          
+          <div class="transaction-item">
+            <div class="transaction-icon">
+              <i class="fas fa-exchange-alt"></i>
+            </div>
+            <div class="transaction-details">
+              <p class="transaction-name">Transfer from Checking</p>
+              <p class="transaction-date">Jul 15, 2025</p>
+              <p class="transaction-account">Savings Account</p>
+            </div>
+            <p class="transaction-amount income">+$500.00</p>
+          </div>
+          
+          <div class="transaction-item">
+            <div class="transaction-icon">
+              <i class="fas fa-home"></i>
+            </div>
+            <div class="transaction-details">
+              <p class="transaction-name">Rent Payment</p>
+              <p class="transaction-date">Jul 01, 2025</p>
+              <p class="transaction-account">Checking Account</p>
+            </div>
+            <p class="transaction-amount expense">-$1,200.00</p>
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- Beneficiaries Screen -->
+    <section id="beneficiaries-screen" class="screen">
+      <header class="app-header">
+        <div class="back-button" id="beneficiaries-back">
+          <i class="fas fa-arrow-left"></i>
+        </div>
+        <h2>Beneficiaries</h2>
+        <div class="header-actions">
+          <button class="btn btn-primary" id="add-beneficiary-btn">
+            <i class="fas fa-plus"></i>
+            Add New
+          </button>
+        </div>
+      </header>
+      
+      <main class="beneficiaries-content">
+        <div class="beneficiaries-list" id="beneficiaries-list">
+          <!-- Beneficiaries will be populated here -->
+        </div>
+        
+        <div class="empty-state" id="empty-beneficiaries" style="display: none;">
+          <div class="empty-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3>No Beneficiaries Added</h3>
+          <p>Add beneficiaries to make transfers easier and faster</p>
+          <button class="btn btn-primary" id="add-first-beneficiary">
+            <i class="fas fa-plus"></i>
+            Add Your First Beneficiary
+          </button>
+        </div>
+      </main>
+    </section>
+
+    <!-- Add/Edit Beneficiary Screen -->
+    <section id="beneficiary-form-screen" class="screen">
+      <header class="app-header">
+        <div class="back-button" id="beneficiary-form-back">
+          <i class="fas fa-arrow-left"></i>
+        </div>
+        <h2 id="beneficiary-form-title">Add Beneficiary</h2>
+      </header>
+      
+      <main class="beneficiary-form-content">
+        <form id="beneficiary-form">
+          <div class="form-section">
+            <h3>Personal Information</h3>
+            
+            <div class="form-group">
+              <label for="beneficiary-name">Full Name *</label>
+              <input type="text" id="beneficiary-name" placeholder="Enter beneficiary's full name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="beneficiary-email">Email Address</label>
+              <input type="email" id="beneficiary-email" placeholder="Enter email address (optional)">
+            </div>
+            
+            <div class="form-group">
+              <label for="beneficiary-phone">Phone Number</label>
+              <input type="tel" id="beneficiary-phone" placeholder="Enter phone number (optional)">
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3>Bank Details</h3>
+            
+            <div class="form-group">
+              <label for="bank-name">Bank Name *</label>
+              <input type="text" id="bank-name" placeholder="Enter bank name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="account-number">Account Number *</label>
+              <input type="text" id="account-number" placeholder="Enter account number" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="routing-number">Routing Number</label>
+              <input type="text" id="routing-number" placeholder="Enter routing number (optional)">
+            </div>
+            
+            <div class="form-group">
+              <label for="account-type">Account Type *</label>
+              <select id="account-type" required>
+                <option value="">Select account type</option>
+                <option value="checking">Checking</option>
+                <option value="savings">Savings</option>
+                <option value="business">Business</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="swift-code">SWIFT/BIC Code</label>
+              <input type="text" id="swift-code" placeholder="For international transfers (optional)">
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3>Additional Information</h3>
+            
+            <div class="form-group">
+              <label for="beneficiary-relationship">Relationship</label>
+              <select id="beneficiary-relationship">
+                <option value="">Select relationship</option>
+                <option value="family">Family Member</option>
+                <option value="friend">Friend</option>
+                <option value="business">Business Partner</option>
+                <option value="vendor">Vendor/Supplier</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="beneficiary-notes">Notes</label>
+              <textarea id="beneficiary-notes" placeholder="Add any additional notes (optional)" rows="3"></textarea>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-secondary" id="cancel-beneficiary">Cancel</button>
+            <button type="submit" class="btn btn-primary">
+              <i class="fas fa-save"></i>
+              Save Beneficiary
+            </button>
+          </div>
+        </form>
+      </main>
+    </section>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" data-screen="dashboard-screen">
+      <i class="fas fa-home"></i>
+      <span>Home</span>
+    </button>
+    <button class="nav-item" data-screen="transfer-screen">
+      <i class="fas fa-exchange-alt"></i>
+      <span>Transfer</span>
+    </button>
+    <button class="nav-item" data-screen="history-screen">
+      <i class="fas fa-history"></i>
+      <span>History</span>
+    </button>
+    <button class="nav-item" data-screen="beneficiaries-screen">
+      <i class="fas fa-users"></i>
+      <span>Beneficiaries</span>
+    </button>
+  </nav>
+
+  <!-- JavaScript -->
+  <script src="js/banking-app.js"></script>
+</body>
+</html>
